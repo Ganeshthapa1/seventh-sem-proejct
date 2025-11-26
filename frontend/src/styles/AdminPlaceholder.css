@@ -1,0 +1,23 @@
+.placeholder-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9fafb;
+  border: 1px dashed #d1d5db;
+  border-radius: 0.5rem;
+  padding: 3rem;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.placeholder-message p {
+  font-size: 1.125rem;
+  color: #6b7280;
+}
+
+.page-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+} 
